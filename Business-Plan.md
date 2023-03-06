@@ -16,5 +16,5 @@
 # Strategy for Next 3-5 Years
 ## 
 
-#Slogan
+# Slogan
 #
