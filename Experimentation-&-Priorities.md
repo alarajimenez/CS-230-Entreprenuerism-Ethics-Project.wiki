@@ -12,12 +12,27 @@ When testing our application in its early stages, we want to ask students who ha
 * Would you be interested in working with us to make this application even better ?
 ### **Analysis of the responses**
 Now that we have input about our application from people who have a couple of years using the internet, we can then modify the application to make it better for the next target audience, high schoolers. After seeing issues we need to fix, what information we might want to modify, and whether our application is looking trustworthy. Also hopefully we can expand our company, as we will be looking for new employees to help us make this application more successful. We are hoping to get a recommendation score of around 5, if it is lower then it means we would need to put in a lot more work before it can be released for its initial purpose. Since a 5 would just mean we are serving a basic service, or the bare minimum of what they would expect from our project.
-## Experiment for OKR 2
-### Questions to Ask in the Survey/Interview for College Students
-### Analysis of the responses
-## Experiment for OKR 3
-### Questions to Ask in the Survey/Interview for College Students
-### Analysis of the responses
+## **Experiment for OKR 2**
+Now our application is starting to get closer to becoming the best version of itself. Now that we have had some feedback from college students, we will implement the more popular suggestions, and offer jobs and internships to those who might be interested in working with our application. Now it’s time to start experimenting with the younger generation, but not our main target audience. We want to offer it to high school students to see what they think. In order to obtain information, we would use a similar process to the previous experiment, except this time we want the students to give us more in-depth answers than the college students. We are not expecting them to be completely knowledgeable of the dangers of the internet ,as they have less experience on the internet than those in college. It will be interesting to see what they think. While conducting this experiment, we will be offering rewards to those who do participate in it, too hopefully get as many inputs as we can and keep making changes so it can get better for our main target audience, elementary school students. We will be storing the information on sheets, and then see any common factors. Once we find most commonly requested features, then we will start to grow off of them. The time given to the high school students will be around a month and we will ask them to answer some questions in order for them to claim their prize.
+### **Questions to Ask in the Survey/Interview for College Students**
+* How was the overall experience with the application on a scale of 1-10?
+* Is there anything you wish was different about the application ?
+* If you were to modify any visual aspect of the application, what would you change ?
+* Does our application seem trustworthy ?
+* Would you recommend this application to your siblings who are just starting to use the internet ?
+* How were the lectures offered on our application ?
+* Are there any extra features you would like to see in the finished application ?
+* Did our application seem engaging enough ?
+* If not then is there a way you would like it to be more engaging ?
+* Did our application make you want to keep learning more about the internet ?
+* Overall on a scale of 1-10 how would you rate our application ?
+* On a scale of 1-10, how likely are you to recommend this application ?
+* Would you prefer our application over generic computer labs ?
+### **Analysis of the responses**
+Now that we are starting to get closer to our target audience , it is starting to become easier to find what changes we should make in order to make it a more polished application. Since we did test it out on highschool students, and with the offering of a reward if they do a feedback form or interview, then we should expect a lot more feedback than we did the first time running the test. By the end of the quarter our application should be ready to be presented to educational institutions around Alameda county, or if not maybe the board of directors of the county. This time around we are hoping to get better feedback about our application and hopefully get a score of around 7 in the rating question, which means we have an overall decent application and is ready for the rest of the county to experience our application. While looking at the sheets to see what way we can keep improving our application to its target audience, the next generation. We are also going to try our best to present the information about the question “Would you prefer our application over generic computer labs ?”. If the result proves that most students prefer our application over computer labs, then that will benefit us.
+## **Experiment for OKR 3**
+### **Questions to Ask in the Survey/Interview for College Students**
+### **Analysis of the responses**
 
-# Priorities
+# **Priorities**
 ##
