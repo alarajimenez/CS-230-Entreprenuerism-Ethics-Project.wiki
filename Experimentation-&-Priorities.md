@@ -43,6 +43,7 @@ How we will be taking input is by seeing the progress by students and sending te
 * Is there any way you recommend to make the application more entertaining ?
 * Is there any way we can make the application more interactive ?
 ### **Analysis of the responses**
-
+From the data gathered, we will be able to determine how the application is affecting both students and teachers. With the company being able to monitor and see if students are progressing at a steady rate. If the students are progressing through activities too fast, we can try to make them more challenging, if they are taking too long on the activities, we can try to make it easier for them. Alongside the constant feedback from the teachers, we will be able to improve the application to a point where the new generations will be able to stay safe in the new world of the internet, in a fun and interactive way.
 # **Priorities**
-##
+## **Priorities for experiment for OKR 1**
+
