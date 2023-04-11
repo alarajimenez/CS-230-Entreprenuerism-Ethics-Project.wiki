@@ -23,11 +23,14 @@ Connecting people safely to internet opportunities.
 
 # Strategy for Next 3-5 Years
 ## 
+## Competition
 The closest competitor I found that provides a similar product to what we are aiming to provide was a company called Netiquette (the company that actually helped me decide not to use that same name when naming the company). 
+### Comparison Between Us and Competition
 The services provided are technically different, but fundamentally very similar in terms of what they provide the user. They provide software for businesses that help them better manage accounting, inventory, payroll, and CRM/POS systems. Although we are providing different services, a few parallels between our product stand out, such as the desire to help our users become more efficient in the tech arena. 
 
 The Netiquette Software provides businesses consistency, a boost in efficiency, and the ability to grow their business. We aim to provide our users with knowledge that they can consistently use whenever they are, and whenever they are, on the internet. We also want to boost our users' efficiency when dealing with things online, such as making passwords, avoiding scams, connecting safely and securely with others, and many more scenarios. Our customers may or may not be business owners, and we want to help them grow their skills with using the internet for any and all [positive] reasons that they may have.
 
+## Results of Case Study on Competition
 Studying and observing Netiquette helped me realize that our company may have more success if we clearly identify our targeted audience. I think we have already done that, and that there are several targeted audiences that we are aiming to help. That being said, I think after our business starts and we start to collect more data, we might be able to analyze trends in our users and be able to aim a little more specifically at certain target audiences, while also accommodating for those from targeted audiences that might not use our services as much. 
 
 I also think that mobile help and services for mobile would be helpful as well, which is something I had not considered before studying Netiquette. There are just as many people out there who are not very tech savvy with computers and the internet, as there are people who struggle with using their phones more efficiently and have trouble with using the internet on their phones as well. 
