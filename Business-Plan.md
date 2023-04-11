@@ -60,15 +60,18 @@ Angel is a programmer and businessman who is passionate about teaching the new g
 <img src ="https://user-images.githubusercontent.com/111475138/231090993-d3790da0-2745-4770-b9d2-e84b6618fd8a.jpg" width="230" height="300">
 
 
-Victor is a programmer and entrepreneur who believes in the importance of safety and efficiency when using the internet. To him, safety and efficiency are the two most important things to consider when browsing the web. He believes that efficiency is oftentimes overlooked, and as a result, users can become distracted, disoriented, lost, and as a result, easy to take advantage of. Victor's philosophies when it comes to using the internet are be direct, literal, cautious, and aware of what you are doing at all times. He hopes to help those in the dark about the dangers of the internet, and equip them with the tools necessary to avoid said dangers, and enjoy the vast number of resources that the internet can provide, safely. 
-
-## Oscar Angulo
-
-Oscar is 
+Victor is a programmer and entrepreneur who believes in the importance of safety and efficiency when using the internet. To him, safety and efficiency are the two most important things to consider when browsing the web. He believes that efficiency is oftentimes overlooked, and as a result, users can become distracted, disoriented, lost, and as a result, easy to take advantage of. Victor's philosophies when it comes to using the internet are be direct, literal, cautious, and aware of what you are doing at all times. Victor oversees the business plan for the company, by assessing all of the information about the company/goals of the company that are important for the future of the company, such as financial opportunities, directions that the company can be taken in, business competitors, etc. He hopes to help those in the dark about the dangers of the internet, and equip them with the tools necessary to avoid said dangers, and enjoy the vast number of resources that the internet can provide, safely. 
 
 ## Xiaojun Gong
 
+Xiaojun is a programmer and cultural coordinator who is all about core values such as 
 
+
+
+## Oscar Angulo
+
+Oscar is a programmer and an business ethics coordinator who believes in the importance of honesty, fairness, integrity, respect, and responsibility when it comes to the internet. He aims to provide our customers with honest products and help them down their path on the internet with the utmost integrity. Oscar believes that we, as people who have advanced experience with the internet, have a responsibility to those in need of guidance with the internet. Integrity is at the core of everything that Oscar does, and he believes it should be at the core of all of our products and services. Oscar oversees 
+all things ethics that concern the company and its users, and as a result he is often consulted when deciding on new policies, in order to determine whether said policies are ethical or not. Oscar hopes to enable the company to do the best job that it can, while providing customers with the most genuine, helpful, and safe netiquette practices around. 
 
 # Strategy for Next 3-5 Years
 ## 
