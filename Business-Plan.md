@@ -47,10 +47,11 @@ https://www.accel.com/
 # Summary of the company's goals/objectives in 6 words or less:
 Connecting people safely to internet opportunities.
 
-# Teams Biographies 
+# Team Member Biographies 
 ## Angel Lara Jimenez
 
 ![image](https://user-images.githubusercontent.com/111475138/231085864-53936f66-2ffc-46f6-8b53-b46321e3102c.png)
+
 
 Angel is a programmer and businessman who is passionate about teaching the new generation about safety while using the internet. He grew up with many different options for surfing the web, but never really knew who to trust, and he feels that the project is important because it will teach the next generation(s) what to click and what not to click. Angel's role in the company is as the head of the company, a leader in all ways, and makes sure the ball stays rolling in all departments. He hopes to one day teach the entire country and provide our service to kids across America, with the hopes of replacing standard computer labs with something more interactive and engaging. 
 
