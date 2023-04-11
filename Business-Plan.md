@@ -11,38 +11,39 @@ The idea came from a need (mainly our observation of the fact that many people l
 The purpose of Netiquette is to educate people, specifically youths and possibly older people (anyone unfamiliar with the internet) so that they can browse/utilize the internet safely, and efficiently. The values of our company include connecting people online to opportunities only the internet can provide, along with those the internet can improve, like exclusive resources and other people. Our first priority above all else is safety. Two questions that guide the startup's choices: 
 1. Who needs our help and how can we reach our targeted audience? 
 2. What processes/achievements are we trying to lead them to accomplish?
-# External Opportunities that exist
+# External/Venture Capital Opportunities that exist
 Five ideas for services that our company can provide: 
 (1) "How to" course on browsing the internet safely and avoid sketchy URL's, offers, people, etc. 
 (2) Firewall and antivirus explanations/setups, along with how to remove viruses and malware. 
 (3) Password development tips/generator. 
 (4) "How to" course on information sharing, explaining the dos and don'ts. 
 (5) "How to" course on communication over the internet (dos and don'ts). 
-There weren't any companies that I was able to find that did any of these things, but there were companies that we would possibly be able to partner with that would be of use in the services I mentioned providing to our users. The following links are to a service called Avast, that provides free firewall/antimalware services that I personally use :
+
+There weren't any companies that I was able to find that did any of these things, but there were companies that we would possibly be able to partner with that would be of use in the services I mentioned providing to our users.
+
+The following links are to a service called Avast, that provides free firewall/antimalware services that I personally use :
 https://www.avast.com/en-us/lp-ppc-free-antivirus-gen?ppc_code=012&ppc=e&gclid=Cj0KCQjw27mhBhC9ARIsAIFsETGEeDVSFRJJBhRgGfJmoWmhL126I_N0GsiPlU5lo5m1uM43hoRIyQgaAp8vEALw_wcB&gclsrc=aw.ds#pc https://www.avast.com/c-malware-removal-tool 
+
 The following link is for a service called LastPass, which helps you generate unique and secure passwords: https://www.lastpass.com/features/password-generator?sfdcid=7014P0000010Wn3QAE&gclid=Cj0KCQjw27mhBhC9ARIsAIFsETEvFkdqlOFUrDn2yv6RURnNg4DLHwEOv4DW-3GZvsSpeeyVBTsGMzAaApWrEALw_wcB 
-Free Malware Scanner & Remover
-[Free Malware Scanner & Remover](https://www.avast.com/c-malware-removal-tool)
-Strong anti-malware protection is a must. Download our free malware scanner and remover to protect your device against malicious software.
-[Password Generator - LastPass](https://www.lastpass.com/features/password-generator?sfdcid=7014P0000010Wn3QAE&gclid=Cj0KCQjw27mhBhC9ARIsAIFsETEvFkdqlOFUrDn2yv6RURnNg4DLHwEOv4DW-3GZvsSpeeyVBTsGMzAaApWrEALw_wcB)
-Create a secure password using our generator tool. Help prevent a security threat by getting a strong password today on Lastpass.com
-Image
-Nani9000_ — 04/06/2023 11:43 PM
-As for venture capital, I believe that Accel, and Bessemer Venture Partners would be interested in funding our startup because they are a tech-based companies with connections in both the tech and healthcare industries. (https://www.esecurityplanet.com/trends/top-vc-firms/) I also think we would interest them based on a few of their past/current investments with companies. Accel has invested in 1Password (password security), Code42 (cybersecurity software), and Tenable (vulnerability scanning). Bessemer Venture Partners has invested in companies like Verodin (cybersecurity analytics), Kenna Security (risk management), PhishMe (incident response), and Auth0 (identity management). The areas of work that the companies listed fall under the same arena of cyber security, and the main focus of our company is to get people on the internet safely, exercising safe and secure practices. Here is a link to Bessemer's website that points out their philosophies, which are centered around curiosity, intellectual honesty, learning and mentorship, empowerment, innovation, and collaboration: https://www.bvp.com/philosophy
+
+As for venture capital, I believe that Accel, and Bessemer Venture Partners would be interested in funding our startup because they are a tech-based companies with connections in both the tech and healthcare industries. (https://www.esecurityplanet.com/trends/top-vc-firms/) 
+
+I also think we would interest them based on a few of their past/current investments with companies. Accel has invested in 1Password (password security), Code42 (cybersecurity software), and Tenable (vulnerability scanning). Bessemer Venture Partners has invested in companies like Verodin (cybersecurity analytics), Kenna Security (risk management), PhishMe (incident response), and Auth0 (identity management). The areas of work that the companies listed fall under the same arena of cyber security, and the main focus of our company is to get people on the internet safely, exercising safe and secure practices. 
+
+Here is a link to Bessemer's website that points out their philosophies, which are centered around curiosity, intellectual honesty, learning and mentorship, empowerment, innovation, and collaboration: https://www.bvp.com/philosophy
+
 All of these ideas, are ideas that our company has in common, and I think our morals/philosophies matching would interest them in our company. 
-Here is a link to Accel's website, where the homepage has many quotes from their portfolio companies that showcase some of their beliefs: https://www.accel.com/
+
+Here is a link to Accel's website, where the homepage has many quotes from their portfolio companies that showcase some of their beliefs:
+https://www.accel.com/
+
 On this page, you can find quotes that mention striving for genuineness in their services, providing better/honest services to customers, showing humility and relying on other for help when needed, and many more that sound like things that we would incorporate into our own business model. 
-[eSecurityPlanet](https://www.esecurityplanet.com/)
-[Sam Ingalls](https://www.esecurityplanet.com/author/singalls/)
-[Top 20 Venture Capital (VC) Firms in Cybersecurity](https://www.esecurityplanet.com/trends/top-vc-firms/)
-Venture Capital firms or VCs are the strategic investors funding innovative ideas in cybersecurity and beyond. Learn more now.
-Top 20 Venture Capital (VC) Firms in Cybersecurity
-Bessemer Venture Partners
-[Philosophy](https://www.bvp.com/philosophy)
-A long history of forward thinking.
-[Accel](https://www.accel.com/)
-First partner to exceptional teams everywhere
-Accel
+https://www.esecurityplanet.com/
+https://www.esecurityplanet.com/author/singalls/
+https://www.esecurityplanet.com/trends/top-vc-firms/
+https://www.bvp.com/philosophy
+https://www.accel.com/
+
 # Summary of the company's goals/objectives in 6 words or less:
 Connecting people safely to internet opportunities.
 
