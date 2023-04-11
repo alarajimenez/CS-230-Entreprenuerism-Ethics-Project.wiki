@@ -1,4 +1,4 @@
-# Company Name - Netiquette 
+# Company Name - Nect
 # Long-Term Vision Statement
 ## What are the Goals
 The goals of our company include:
