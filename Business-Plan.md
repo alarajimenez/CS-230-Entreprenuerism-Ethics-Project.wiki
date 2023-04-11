@@ -56,7 +56,7 @@ Angel is a programmer and businessman who is passionate about teaching the new g
 
 ## Victor Anguiano
 
-![IMG_5228](https://user-images.githubusercontent.com/111475138/231090240-ae9d94f7-efff-4fb5-987b-15a25ef5096f.png)
+![IMG_5228](https://user-images.githubusercontent.com/111475138/231090240-ae9d94f7-efff-4fb5-987b-15a25ef5096f.jpg)
 
 Victor is a programmer and entrepreneur who believes in the importance of safety and efficiency when using the internet. To him, safety and efficiency are the two most important things to consider when browsing the web. He believes that efficiency is oftentimes overlooked, and as a result, users can become distracted, disoriented, lost, and as a result, easy to take advantage of. Victor's philosophies when it comes to using the internet are be direct, literal, cautious, and aware of what you are doing at all times. He hopes to help those in the dark about the dangers of the internet, and equip them with the tools necessary to avoid said dangers, and enjoy the vast number of resources that the internet can provide, safely. 
 
