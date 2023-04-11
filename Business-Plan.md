@@ -68,6 +68,7 @@ Xiaojun is a programmer and cultural coordinator who is all about core values of
 
 
 ## Oscar Angulo
+<img src = "https://user-images.githubusercontent.com/124306610/231254502-5333ef13-3dee-43f1-b374-8f5ad46b54bb.png" width="230" height="300">
 
 Oscar is a programmer and an business ethics coordinator who believes in the importance of honesty, fairness, integrity, respect, and responsibility when it comes to the internet. He aims to provide our customers with honest products and help them down their path on the internet with the utmost integrity. Oscar believes that we, as people who have advanced experience with the internet, have a responsibility to those in need of guidance with the internet. Integrity is at the core of everything that Oscar does, and he believes it should be at the core of all of our products and services. Oscar oversees 
 all things ethics that concern the company and its users, and as a result he is often consulted when deciding on new policies, in order to determine whether said policies are ethical or not. Oscar hopes to enable the company to do the best job that it can, while providing customers with the most genuine, helpful, and safe netiquette practices around. 
