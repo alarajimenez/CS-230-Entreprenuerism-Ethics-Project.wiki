@@ -1,30 +1,36 @@
-# Core Items
-##
-Providing factual information: all data collected is accurate, reliable, and relevant to the research or project at hand. It is important to ensure that data is not manipulated or misrepresented in any way.
+#Core Values
 
-Data collected to be securely stored:cthe importance of protecting the privacy and security of the data collected. This may involve implementing appropriate security measures, such as encryption, firewalls, and access controls, to ensure that only authorized personnel have access to the data.
+Commitment to our End User
 
-Optimization to require less information that the user would find personal: minimizing the amount of personal information collected from users, while still collecting enough information to conduct the research or project. This can help to protect user privacy and build trust with users.
+Emphasis on Factual Information
+The Main Goal in (Company name) is to provide the most accurate information available to our clients. Based on collected data that only we are able to see will lead us to a more streamlined curriculum that will help the client but also aide us in our mission to pinpoint specific patterns and optimize for a better Educational plan 
 
-Information used for research purposes within the company:using the data collected only for the purposes of the research or project, and not sharing it with third parties or using it for other purposes without explicit user consent.
+Respect for our Service User
+It is understood that the use of technology and data collection creates doubts. But at (company name) our main focus is to help create a better future. Users are welcome to opt-out of sharing information that they deem beyond the scope of our professional relationship  And data collected from our client shall only be used for research purposes within (company name). In the event that excess data is collected, that information will remain confidential and have no involvement with any third party.
 
-Transparency with admission to error: being open and honest with users about any mistakes or errors made in collecting or analyzing the data, and taking responsibility for correcting them.
+Transparency
+Building trust is a major part of our business, and maintaining that trust is what keeps those wheels moving. Openness helps build that trust so providing updates to our clients on our findings within the company. This module builds up on sharing factual information in that accurate representations will be given regardless if it's a positive or negative.
 
-Any concerns will be accompanied with a thorough explanation: being responsive to user concerns or questions about data collection and use, and providing clear and detailed explanations of any issues that arise.
+    B. 	Commitment to our Team Members
 
-No data will go to waste: ensuring that all data collected is used effectively, and not discarded or wasted. This can involve using data to inform future research or projects, or sharing it with other researchers or organizations to help advance scientific or societal goals.
+Communication
+	At (company name) one goal is to keep the conversation going as it leads to innovation in our services, no idea is out of the ordinary and no end objective is ever hard to reach. Our Open Door Policy will help address any issues any Team Member may have while helping to keep confidentiality if the contributor may please.
+
+Privacy.
+As much as we value openness within our company, we also merit privacy. Similar to how information is handled with the End User, the same ethos is applied to our Team Members. No information will be collected nor shared unless it is necessary and release is authorized by the involved parties. Any statements made by a team member outside the workplace setting (ie Social Media) will be their responsibility and shall not reflect the views of (company name) as a whole.
+
+Equality
+In our mission to help provide premier service to our client, collaboration is essential and diversity is what is needed. Different perspectives leads to creativity and breakthrough advancement and it’s important to have everyone involved with equal opportunities to share any innovative ideas that they have in mind. No idea is ever too dull and wether you’re an intern, board member, male, female you’ll have a platform and your voice will be heard.
 
 
-# Board
-##
-Teachers/Educators: Teachers and educators have a wealth of experience and knowledge in their respective fields, and can provide valuable insights into educational policy, pedagogy, and student learning.
+Meet our Board Members
 
-Parent: A parent can bring a unique perspective to the board, particularly with respect to issues related to child development, family dynamics, and community engagement.
+Bill Gates - Born in 1955 in Seattle Washington, by being the co-founder and CEO of Microsoft 1975, he helped pave the way for advancement in software development  with breakthrough innovations such as Windows OS, Internet Explorer and the gaming console Xbox, all of which are household names to this day. With Gates on the (company name) Board, his extensive resume and expertise on software will help keep our expectations realistic. Since he has seen the evolution of what we know today in regards to technology since the beginning, we are confident that his knowledge will help us develop detrimental software for today’s generation as well as preparing us for future generations to come.
 
-Therapists: Therapists can provide valuable insights into mental health and wellness, as well as issues related to individual and group behavior.
+Alison Gopnik - Gopnik is a developmental psychologist and professor at the University of California, Berkeley. She focuses on researching childhood development and is also the Author of “The Philosophical Baby: What Children’s Minds Tell Us about Truth, Love, and the Meaning of Life”  and has made many appearances on television programs such as “The Colbert Report” and “The Charlie Rose Show”. Her emphasis on childhood development will help aide us in pinpointing what areas in our program should be emphasized more in order to have our client have a greater understanding and help them prepare for the future. Gopnik would also be detrimental in helping us enumerate our successes with the program and cutting out what does not work for our target demographics.
+Melissa Guevara - Born in 1994, she has seen the evolution of the internet since the beginning of the .com boom of the late 90’s up until today’s app revolution.  Ms Guevara is a mother of two young boys and believes it is important to help them get prepared for the future of a technology dependent world. With having her as a board member, she could provide insight of how the program is working for her two kids and she could discuss any doubts or concerns she has, as her experience could lead to vital advances on how to help approach those who are doubtful of our efforts to help educate a developing generation.
 
-Bill Gates/Elon Musk (big tech leaders): Bill Gates and Elon Musk are both well-known figures in the tech industry, and can provide valuable insights into emerging technologies, innovation, and entrepreneurship.
 
-Social Media Tech founders: Social media tech founders can provide insights into the role of technology in shaping social and cultural trends, as well as issues related to privacy, security, and digital literacy.
 
-College Student or any Gen Z people: A college student or member of Generation Z can bring a fresh perspective to the board, particularly with respect to issues related to diversity, equity, and inclusion, as well as emerging trends in education, technology, and social media.
+
+
