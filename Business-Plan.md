@@ -49,9 +49,24 @@ Connecting people safely to internet opportunities.
 
 # Teams Biographies 
 ## Angel Lara Jimenez
+
+![image](https://user-images.githubusercontent.com/111475138/231085864-53936f66-2ffc-46f6-8b53-b46321e3102c.png)
+
+Angel is a programmer and businessman who is passionate about teaching the new generation about safety while using the internet. He grew up with many different options for surfing the web, but never really knew who to trust, and he feels that the project is important because it will teach the next generation(s) what to click and what not to click. Angel's role in the company is as the head of the company, a leader in all ways, and makes sure the ball stays rolling in all departments. He hopes to one day teach the entire country and provide our service to kids across America, with the hopes of replacing standard computer labs with something more interactive and engaging. 
+
 ## Victor Anguiano
+
+![IMG_5228](https://user-images.githubusercontent.com/111475138/231089469-6a5ce691-ad23-4e67-a893-a3d55e8669f0.jpg) 
+
+Victor is a programmer and entrepreneur who believes in the importance of safety and efficiency when using the internet. To him, safety and efficiency are the two most important things to consider when browsing the web. He believes that efficiency is oftentimes overlooked, and as a result, users can become distracted, disoriented, lost, and as a result, easy to take advantage of. Victor's philosophies when it comes to using the internet are be direct, literal, cautious, and aware of what you are doing at all times. He hopes to help those in the dark about the dangers of the internet, and equip them with the tools necessary to avoid said dangers, and enjoy the vast number of resources that the internet can provide, safely. 
+
 ## Oscar Angulo
+
+Oscar is 
+
 ## Xiaojun Gong
+
+
 
 # Strategy for Next 3-5 Years
 ## 
