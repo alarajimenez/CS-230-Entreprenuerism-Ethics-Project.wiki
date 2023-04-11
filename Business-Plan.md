@@ -25,7 +25,8 @@ Connecting people safely to internet opportunities.
 ## 
 ## Competition
 The closest competitor I found that provides a similar product to what we are aiming to provide was a company called Netiquette (the company that actually helped me decide not to use that same name when naming the company). 
-### Comparison Between Us and Competition
+
+## Comparison Between Us and Competition
 The services provided are technically different, but fundamentally very similar in terms of what they provide the user. They provide software for businesses that help them better manage accounting, inventory, payroll, and CRM/POS systems. Although we are providing different services, a few parallels between our product stand out, such as the desire to help our users become more efficient in the tech arena. 
 
 The Netiquette Software provides businesses consistency, a boost in efficiency, and the ability to grow their business. We aim to provide our users with knowledge that they can consistently use whenever they are, and whenever they are, on the internet. We also want to boost our users' efficiency when dealing with things online, such as making passwords, avoiding scams, connecting safely and securely with others, and many more scenarios. Our customers may or may not be business owners, and we want to help them grow their skills with using the internet for any and all [positive] reasons that they may have.
