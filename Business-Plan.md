@@ -64,7 +64,7 @@ Victor is a programmer and entrepreneur who believes in the importance of safety
 
 ## Xiaojun Gong
 
-![image](https://user-images.githubusercontent.com/123503321/231264236-cb515da2-ea96-4020-b420-328a7f43275d.png)
+![image](https://user-images.githubusercontent.com/123503321/231264658-b3d6794a-aa67-4380-970c-fc87a4f2f097.png)
 
 Xiaojun is a programmer and cultural coordinator who is all about core values of empowerment, teaching, and transparency. He believes that the most important part of the internet is the possibility of limitless resources for a near limitless amount of topics. Xiaojun oversees the cultural aspects of the company such as values of the company, the company's image, and how we function as a company based on a core set of values. It is important to him that our business who is focusing on teaching, also makes sure to do a good job of uplifting those who we teach and not only enable but encourage our users. Transparency is at the heart of the culture for Nect, and Xiaojun is the reason behind this. It is his personal mission to ensure that the company remains transparent in all we do, which means no hidden fees, no secret spying on users, and no selling user data without their consent ever. Xiaojun hopes to help the company provide users with impactful services that customers have the utmost trust and confidence in.
 
