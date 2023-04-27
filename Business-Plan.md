@@ -8,7 +8,7 @@ The goals of our company include:
 ## Where did the idea come from
 The idea came from a need (mainly our observation of the fact that many people lack netiquette, and knowledge of how to use the internet effectively and safely), and was also inspired by the website/app service Duolingo. We modified the concept of Duolingo to fit learning the ways of the internet.
 ## What is the purpose, values, and mission
-The purpose of Netiquette is to educate people, specifically youths and possibly older people (anyone unfamiliar with the internet) so that they can browse/utilize the internet safely, and efficiently. The values of our company include connecting people online to opportunities only the internet can provide, along with those the internet can improve, like exclusive resources and other people. Our first priority above all else is safety. Two questions that guide the startup's choices: 
+The purpose of Nect is to educate people, specifically youths and possibly older people (anyone unfamiliar with the internet) so that they can browse/utilize the internet safely, and efficiently. The values of our company include connecting people online to opportunities only the internet can provide, along with those the internet can improve, like exclusive resources and other people. Our first priority above all else is safety. Two questions that guide the startup's choices: 
 1. Who needs our help and how can we reach our targeted audience? 
 2. What processes/achievements are we trying to lead them to accomplish?
 # External/Venture Capital Opportunities that exist
