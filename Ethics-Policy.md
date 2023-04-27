@@ -14,7 +14,7 @@ Building trust is a major part of our business, and maintaining that trust is wh
 ## B. Commitment to our Team Members
 
 ### B1. Communication
-At (company name) one goal is to keep the conversation going as it leads to innovation in our services, no idea is out of the ordinary and no end objective is ever hard to reach. Our Open Door Policy will help address any issues any Team Member may have while helping to keep confidentiality if the contributor may please.
+At Nect one goal is to keep the conversation going as it leads to innovation in our services, no idea is out of the ordinary and no end objective is ever hard to reach. Our Open Door Policy will help address any issues any Team Member may have while helping to keep confidentiality if the contributor may please.
 
 ### B2. Privacy
 As much as we value openness within our company, we also merit privacy. Similar to how information is handled with the End User, the same ethos is applied to our Team Members. No information will be collected nor shared unless it is necessary and release is authorized by the involved parties. Any statements made by a team member outside the workplace setting (ie Social Media) will be their responsibility and shall not reflect the views of Nect as a whole.
