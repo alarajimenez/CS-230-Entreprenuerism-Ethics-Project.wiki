@@ -37,7 +37,7 @@ All of these ideas, are ideas that our company has in common, and I think our mo
 Here is a link to Accel's website, where the homepage has many quotes from their portfolio companies that showcase some of their beliefs:
 https://www.accel.com/
 
-On this page, you can find quotes that mention striving for genuineness in their services, providing better/honest services to customers, showing humility and relying on other for help when needed, and many more that sound like things that we would incorporate into our own business model. 
+On this page, you can find quotes that mention striving for genuineness in their services, providing better/honest services to customers, showing humility and relying on others for help when needed, and many more that sound like things that we would incorporate into our own business model. 
 https://www.esecurityplanet.com/
 https://www.esecurityplanet.com/author/singalls/
 https://www.esecurityplanet.com/trends/top-vc-firms/
