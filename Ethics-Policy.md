@@ -6,7 +6,7 @@
 The main goal of Nect is to provide the most accurate information available to our clients. Based on collected data that only we are able to see will lead us to a more streamlined curriculum that will help the client but also aide us in our mission to pinpoint specific patterns and optimize for a better Educational plan 
 
 ### A2. Respect for our Service User
-It is understood that the use of technology and data collection creates doubts. But at (company name) our main focus is to help create a better future. Users are welcome to opt-out of sharing information that they deem beyond the scope of our professional relationship  And data collected from our client shall only be used for research purposes within Nect. In the event that excess data is collected, that information will remain confidential and have no involvement with any third party.
+It is understood that the use of technology and data collection creates doubts. But at Nect our main focus is to help create a better future. Users are welcome to opt-out of sharing information that they deem beyond the scope of our professional relationship  And data collected from our client shall only be used for research purposes within Nect. In the event that excess data is collected, that information will remain confidential and have no involvement with any third party.
 
 ### A3. Transparency
 Building trust is a major part of our business, and maintaining that trust is what keeps those wheels moving. Openness helps build that trust so providing updates to our clients on our findings within the company. This module builds up on sharing factual information in that accurate representations will be given regardless if it's a positive or negative.
